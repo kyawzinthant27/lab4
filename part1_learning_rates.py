@@ -3,6 +3,8 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 
+import utils.transport
+import utils.session
 data = pd.read_csv("insurance_charges.csv")
 
 X = data[["age", "gender", "bmi"]].to_numpy(dtype=float)

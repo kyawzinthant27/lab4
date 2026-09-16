@@ -1,0 +1,4 @@
+JobID           JobName  Partition      State    Elapsed ExitCode 
+------------ ---------- ---------- ---------- ---------- -------- 
+13654              lab4    gpu4090  COMPLETED   00:00:06      0:0 
+13654.batch       batch             COMPLETED   00:00:06      0:0 
